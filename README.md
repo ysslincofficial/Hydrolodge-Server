@@ -1,35 +1,13 @@
-"# Hydrolodge_Server" 
-Packages Need to Run Code:
+# Hydro Lodge Server
 
-npm 11.9.0
-Node.js 24.14.0
+This repository contains supporting server code for the broader [Hydro Lodge project](https://github.com/ysslincofficial/Hydro-Lodge-App). The project gateway describes the mission, app preview, related repositories, overall status, and governing license.
 
-install instructions
+## Repository contents
 
-1: clone repositiory
- 
-2.1: open a command prompt in that folder and run the following
+The repository includes a Node.js server, application classes and controllers, database-related code, and Windows helper scripts. It is a supporting component; this repository alone does not represent the complete Hydro Lodge system or establish that the server is currently deployed or integrated with the companion app and sensor.
 
-npm install
+The previous installation notes and dependency vulnerability count are out of date and have been removed. Use the current `package.json`, lockfile, and scripts as the source of truth when setting up this code; review dependency advisories before deploying it.
 
-it should look like below (subject to change)
+## License
 
-added 287 packages, and audited 288 packages in 11s
-
-62 packages are looking for funding
-  run `npm fund` for details
-
-10 vulnerabilities (2 low, 1 moderate, 7 high)
-
-2.2: if 2.1: does not work, manually install these below, as these are all that is being used as of March 30th 2026
-
-npm install (yes this one, it installs 15 packages)
-npm install reflect-metadata
-npm install express
-npm install typeorm
-npm install sqlite3
-npm install bcrypt
-
-3: open project in VScode
-4: open a command prompt in the folder and run "node server.js"
-5: if it still does not run, good luck
+Original Hydro Lodge project materials in this repository are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). Third-party software and materials remain subject to their own terms.
