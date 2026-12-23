@@ -18,3 +18,7 @@ The repository also includes `RunServer.bat` and `Install.bat`. Prefer the comma
 ## Scope
 
 The server connects user, growing-unit, plant, and WordPress article controllers. It is a supporting code repository, not a production deployment or an integrated sensor service. Review configuration, data handling, and security before exposing it beyond local development.
+
+## License
+
+Original Hydro Lodge project materials are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). The license applies to materials YSSL Inc. owns or is authorized to license; third-party software and materials remain subject to their own terms.
