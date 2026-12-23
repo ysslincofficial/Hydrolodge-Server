@@ -1,13 +1,20 @@
 # Hydro Lodge Server
 
-This repository contains supporting server code for the broader [Hydro Lodge project](https://github.com/ysslincofficial/Hydro-Lodge-App). The project gateway describes the mission, app preview, related repositories, overall status, and governing license.
+This repository contains a Node.js/Express backend for the Hydro Lodge app. The overall project mission and component status are in the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/PROJECT_OVERVIEW.md).
 
-## Repository contents
+## Run locally
 
-The repository includes a Node.js server, application classes and controllers, database-related code, and Windows helper scripts. It is a supporting component; this repository alone does not represent the complete Hydro Lodge system or establish that the server is currently deployed or integrated with the companion app and sensor.
+Requirements are Node.js 24.14.0 and npm 11.9.0, as recorded in `package.json` and `.nvmrc`.
 
-The previous installation notes and dependency vulnerability count are out of date and have been removed. Use the current `package.json`, lockfile, and scripts as the source of truth when setting up this code; review dependency advisories before deploying it.
+```sh
+npm ci
+npm start
+```
 
-## License
+On startup, the server asks for the WordPress host (press Enter to use `localhost/wordpress`), initializes the SQLite database, and asks whether to seed test data. Seeding may initialize/reset data; choose carefully if preserving a local database matters. The server listens on port 3000.
 
-Original Hydro Lodge project materials in this repository are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). Third-party software and materials remain subject to their own terms.
+The repository also includes `RunServer.bat` and `Install.bat`. Prefer the commands above: `Install.bat` runs `npm audit fix --force`, which may change dependency versions beyond the lockfile.
+
+## Scope
+
+The server connects user, growing-unit, plant, and WordPress article controllers. It is a supporting code repository, not a production deployment or an integrated sensor service. Review configuration, data handling, and security before exposing it beyond local development.
