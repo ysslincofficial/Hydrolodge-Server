@@ -19,10 +19,13 @@ The repository also includes `RunServer.bat` and `Install.bat`. Prefer the comma
 
 The server connects user, growing-unit, plant, and WordPress article controllers. It is a supporting code repository, not a production deployment or an integrated sensor service. Review configuration, data handling, and security before exposing it beyond local development.
 
-## Support this work
+## What support enables
 
-Support the development of YSSL projects through [GitHub Sponsors](https://github.com/sponsors/ysslincofficial).
+Support helps us build and test the Hydro Lodge backend, improve data operations and integration with app and site components, and make local development clearer. This is supporting code, not a production deployment.
 
+We share what is working, what remains experimental, and what we are working toward.
+
+**[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support our company-level work. For partnership inquiries or other support arrangements, contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
 ## License
 
 Original Hydro Lodge project materials are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). The license applies to materials YSSL Inc. owns or is authorized to license; third-party software and materials remain subject to their own terms.
