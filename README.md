@@ -1,6 +1,6 @@
 # Hydro Lodge Server
 
-This repository contains a Node.js/Express backend for the Hydro Lodge app. The overall project mission and component status are in the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/PROJECT_OVERVIEW.md).
+This repository contains a Node.js/Express backend for the Hydro Lodge app. The overall project mission and component status are in the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge).
 
 ## Run locally
 
