@@ -1,6 +1,6 @@
 # Hydro Lodge Server
 
-This repository contains a Node.js/Express backend for the Hydro Lodge app. The overall project mission and component status are in the [Hydro Lodge project overview](https://github.com/ysslincofficial/Hydro-Lodge).
+This repository contains a local-development Node.js/Express backend for the Hydro Lodge app, using SQLite for application data. It is a separate prototype component, not a production service; the [project overview](https://github.com/ysslincofficial/Hydro-Lodge) describes the broader project and component status.
 
 ## Run locally
 
@@ -21,7 +21,7 @@ The server connects user, growing-unit, plant, and WordPress article controllers
 
 ## What support enables
 
-Support helps us build and test the Hydro Lodge backend, improve data operations and integration with app and site components, and make local development clearer. This is supporting code, not a production deployment.
+Support helps us improve and test the local Hydro Lodge API and its account, growing-unit, plant, and article flows. This development backend is not a production service, and the sensor work is not integrated into it.
 
 We share what is working, what remains experimental, and what we are working toward.
 
